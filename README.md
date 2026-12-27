@@ -1,5 +1,15 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Dancing+Script&weight=700&size=29&pause=1000&color=37FFAD&background=FFFFFF00&width=435&lines=Hello+JinBeom's+Github)](https://git.io/typing-svg)
 
+**Tech Stack**
+- **Language** · Java (17+)
+- **Framework** · Spring (Boot, MVC), JPA
+- **Database** · MySQL, MariaDB, PostgreSQL
+- **Infra** · AWS, Docker
+- **Middleware** · Nginx
+
+**Interested in**
+- Design Pattern, Agile, DDD, MSA
+
 **Experience**
 - @LIKELION 11th Member (23.03~23.12)
 - @9oormthon 4th Member (25.03~25.09) 🔥 Hackathon Finalist
