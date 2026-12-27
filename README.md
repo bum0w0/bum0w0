@@ -1,4 +1,9 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Dancing+Script&weight=700&size=29&pause=1000&color=37FFAD&background=FFFFFF00&width=435&lines=Hello+JinBeom's+Github)](https://git.io/typing-svg)
+### 도메인을 이해하고, 그에 맞는 설계를 고민합니다.
+
+> 서비스가 자라는 만큼 코드와 구조도 함께 자라야 한다고 생각합니다. 처음부터 완벽한 정답을 정하기보다, 변화에 맞춰 더 나은 선택을 찾아갑니다. <br>
+> 👉 Contact: kgy5988@gmail.com
+
+<br>
 
 **Tech Stack**
 - **Language** · Java (17+)
