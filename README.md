@@ -18,7 +18,7 @@
 - @LIKELION 14th Member (26.03~26.12)
 - @Programmers DevCourse 7th (26.06~26.09) 🚀 Advanced Track
 - [@JECT](https://ject.kr) Makers Team 1 Backend Developer (26.10~Present)
-- [@DND](https://dnd.ac) 16th Member (27.01~27.03)
+- [@DND](https://dnd.ac) 16th Backend Developer (27.01~27.03)
 
 **Featured**
 - [**기획·디자인·개발이 함께 만든 서비스, 수집 팀의 성장 스토리**](https://blog.swyp.im/building-a-real-service-together/?ref=ghost-explore) · *스위프(SWYP)*
